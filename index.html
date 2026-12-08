@@ -358,11 +358,6 @@
     .shop-preview {display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:center;}
     .shop-preview-image {border-radius:24px;overflow:hidden;margin-bottom:14px;box-shadow:0 16px 42px rgba(66,43,31,.10);}
     .shop-preview-image img {display:block;width:100%;aspect-ratio:16/9;object-fit:cover;}
-    .shop-cards {display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
-    .shop-card {padding:20px;border-radius:20px;background:white;border:1px solid var(--line);}
-    .shop-card small {color:var(--red);font-weight:900;text-transform:uppercase;letter-spacing:.08em;}
-    .shop-card h3 {margin-top:8px;}
-    .shop-card p {color:var(--muted);font-size:.9rem;margin-bottom:0;}
     .premium-grid {
       display: grid;
       grid-template-columns: .95fr 1.05fr;
@@ -508,7 +503,6 @@
       .hero, .system-grid, .premium-grid, .story-grid, .shop-preview { grid-template-columns: 1fr; }
       .hero-visual, .hero-visual img { min-height: 390px; }
       .featured-product-grid { grid-template-columns: repeat(2, 1fr); }
-      .shop-cards { grid-template-columns: 1fr; }
       .classic-product-grid { grid-template-columns: repeat(3, 1fr); }
       .collection-intro { align-items: flex-start; flex-direction: column; }
       .collection-note { text-align: left; }
@@ -691,7 +685,20 @@
       </div>
     </section>
 
-    <section class="section alt"><div class="wrap shop-preview"><div><div class="eyebrow">Coffee bundles</div><h2>Start with a bundle, then find your favorite.</h2><p class="section-copy">Explore the U.S. collection through single sleeves and curated bundles. Nespresso Original compatible sleeves have a suggested MSRP of $7.99, and orders of $40 or more qualify for free standard shipping.</p><div class="hero-actions"><a class="btn btn-primary" href="https://remacaffeusa.com/">Explore the online store</a></div></div><div><div class="shop-preview-image"><img src="assets/hero-rema-product-placement.png" alt="Woman enjoying espresso beside Rema Caffè capsules in a sunlit European-style kitchen"></div><div class="shop-cards"><article class="shop-card"><small>3 sleeves · $21.99</small><h3>Sweet Escape Trio</h3><p>Cookies, Caramel and Hazelnut.</p></article><article class="shop-card"><small>4 sleeves · $28.99</small><h3>Espresso Discovery Bundle</h3><p>Explore all four classic espresso styles.</p></article><article class="shop-card"><small>10 sleeves · $71.91</small><h3>Build Your Own 10</h3><p>Choose any 10 sleeves and pay for 9.</p></article><article class="shop-card"><small>7 sleeves · $49.99</small><h3>Complete Discovery Bundle</h3><p>One sleeve of every U.S. Nespresso coffee.</p></article></div></div></div></section>
+    <section class="section alt">
+      <div class="wrap shop-preview">
+        <div>
+          <h2>Coffee bundles</h2>
+          <p class="section-copy">Explore classic espresso and flavored coffees for Nespresso Original machines. See the current bundles and prices at Rema Caffè USA.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://remacaffeusa.com/collections/bundles">Shop coffee bundles</a>
+          </div>
+        </div>
+        <div class="shop-preview-image">
+          <img src="assets/hero-rema-product-placement.png" alt="Woman enjoying espresso beside Rema Caffè capsules in a sunlit European-style kitchen">
+        </div>
+      </div>
+    </section>
 
     <section id="premium" class="section">
       <div class="wrap premium-grid">
